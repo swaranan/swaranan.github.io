@@ -1,5 +1,5 @@
 // Reveal on scroll
-const SELECTOR = '.section__label, .about__body, .card, .timeline__item, .toolkit__group, .contact__big';
+const SELECTOR = '.section__label, .about__body, .card, .timeline__item, .plugin, .toolkit__group, .contact__big';
 
 export function initReveal() {
   if (!('IntersectionObserver' in window)) return;
