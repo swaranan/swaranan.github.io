@@ -1,6 +1,10 @@
 @use '../abstracts/variables' as *;
 
 .plugin {
+  & + & {
+    margin-top: 1.5rem;
+  }
+
   padding: 2rem 1.75rem;
   border: 1px solid $line;
   border-radius: 16px;
@@ -18,5 +22,9 @@
 
   .tags {
     margin-bottom: 1.5rem;
+  }
+
+  .tags:last-child {
+    margin-bottom: 0;
   }
 }
